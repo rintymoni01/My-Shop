@@ -1,0 +1,72 @@
+ [
+  {
+    "name": "Rayma Moni",
+    "review": "The product quality is excellent and the delivery was on time. ",
+    "image": "/image/image2.webp",
+    "coverImg": "/image/Rectangled344.png",
+    "rating": 4.8
+  },
+  {
+    "name": "Subrata Das",
+    "review": "Fast delivery, great quality, and the color matched exactly. ",
+    "image": "/image/image3.webp",
+    "coverImg": "/image/image5.jpg",
+    "rating": 4.3
+  },
+  {
+    "name": "Ayesha Khan",
+    "review": "Loved the fabric and finishing. Fits perfectly and  premium. ",
+    "image": "/image/image.webp",
+    "coverImg": "/image/image8.jpg",
+    "rating": 4.7
+  },
+  {
+    "name": "Mosaddeq Ali",
+    "review": " The size chart was a bit confusing though.",
+    "image": "/image/image2.webp",
+    "coverImg": "/image/image7.jpg",
+    "rating": 4.1
+  },
+  {
+    "name": "Tania Rahman",
+    "review": "Fast delivery, great quality, and the color matched exactly .",
+    "image": "/image/image3.webp",
+    "coverImg": "/image/Rectangle5344.png",
+    "rating": 5.0
+  },
+  {
+    "name": "Farhan Hasan",
+    "review": "Stitching wasn't as expected but customer service handled .",
+    "image": "/image/image.webp",
+    "coverImg": "/image/image9.jpg",
+    "rating": 3.2
+  },
+  {
+    "name": "Md. Kamrul",
+    "review": "Received the order without any issues. Good product for the price.",
+    "image": "/image/image2.webp",
+    "coverImg": "/image/image9.png",
+    "rating": 4.5
+  },
+  {
+    "name": "Nusrat Jahan",
+    "review": "Beautiful design and very comfortable to wear. Delivery was a bit late .",
+    "image": "/image/image3.webp",
+    "coverImg": "/image/images4.jpg",
+    "rating": 4.4
+  },
+  {
+    "name": "Alim Uddin",
+    "review": "Customer service was very helpful. The product had a small defect .",
+    "image": "/image/image.webp",
+    "coverImg": "/image/Rectangle09433.png",
+    "rating": 4.0
+  },
+  {
+    "name": "Rafiq Ahmed",
+    "review": "Great value for money. The colors are vibrant and stitching is neat. ",
+    "image": "/image/image3.webp",
+    "coverImg": "/image/image8.jpg",
+    "rating": 4.6
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton Shirt",
+    "category": "Shirt",
+    "price": 1250,
+   "image": "/image/image.png",
+    "rating": 4.6
+  },
+  {
+    "id": 2,
+    "name": "Premium Formal Shirt",
+    "category": "Shirt",
+    "price": 1680,
+    "image": "/image/faster-maroon.jpg",
+    "rating": 2.8
+  },
+  {
+    "id": 3,
+    "name": "Soft Silk Saree Designer",
+    "category": "Jama",
+    "price": 3200,
+    "image": "/image/Rectangle5344.png",
+    "rating": 3.7
+  },
+  {
+    "id": 4,
+    "name": "Designer Katan Saree",
+    "category": "Jama",
+    "price": 4500,
+    "image": "/image/Rectangle4344.png",
+    "rating": 3.9
+  },
+  {
+    "id": 5,
+    "name": "Elegant Gold-Plated Necklace",
+    "category": "Jewelry",
+    "price": 1350,
+    "image": "/image/Rectangle 344 (1).png",
+    "rating": 2.5
+  },
+  {
+    "id": 6,
+    "name": "Premium Stone Earrings",
+    "category": "Jewelry",
+    "price": 850,
+    "image": "/image/Rectangle09344.png",
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "name": "Winter Cotton Jacket",
+    "category": "Jacket",
+    "price": 2200,
+    "image": "/image/Rectangle1344.png",
+    "rating": 4.6
+  },
+  {
+    "id": 8,
+    "name": "Stylish Denim Jacket",
+    "category": "Jacket",
+    "price": 2600,
+    "image": " /image/Rectangle344.png",
+    "rating": 2.8
+  },
+  {
+    "id": 9,
+    "name": "Trendy Oversize T-Shirt",
+    "category": "Jama",
+    "price": 750,
+    "image": "/image/Rectangle0433.png",
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "name": "Premium Round Neck T-Shirt",
+    "category": "Jama",
+    "price": 690,
+    "image": "/image/Rectangled344.png",
+    "rating": 5
+  },
+
+
+
+  {
+    "id": 11,
+    "name": "Casual Linen Shirt",
+    "category": "Shirt",
+    "price": 1400,
+    "image": " public/image/download.jpg",
+    "rating": 2.6
+  },
+  {
+    "id": 12,
+    "name": "Luxury Muslin Saree",
+    "category": "Jama",
+    "price": 3800,
+    "image": "/image/Rectangle433.png",
+    "rating": 4.8
+  },
+  {
+    "id": 13,
+    "name": "Crystal Pendant Necklace",
+    "category": "Jewelry",
+    "price": 1100,
+    "image": "/image/image18.png",
+    "rating": 3.7
+  },
+  {
+    "id": 14,
+    "name": "Modern Hoop Earrings",
+    "category": "Jewelry",
+    "price": 650,
+    "image": "  /image/Rectangle2344.png",
+   
+    "rating": 4.2
+  },
+  {
+    "id": 15,
+    "name": "Premium Leather Jacket",
+    "category": "Jacket",
+    "price": 3500,
+    "image": " /image/Rectangle0344.png",
+    "rating": 4.9
+  },
+  {
+    "id": 16,
+    "name": "Casual Cotton Jacket",
+    "category": "Jacket",
+    "price": 1950,
+    "image": " /image/Rectangle8344.png",
+    "rating": 4.5
+  },
+    {
+    "id": 17,
+    "name": "Printed Graphic T-Shirt ",
+    "category": "Jama",
+    "price": 820,
+    "image": " /image/Rectangle99344.png",
+    "rating": 4
+  },
+  {
+    "id": 18,
+    "name": "Classic Polo T-Shirt",
+    "category": "Jama",
+    "price": 950,
+    "image": "/image/image156.png",
+    "rating": 3.7
+  },
+  {
+    "id": 19,
+    "name": "Premium Georgette Saree",
+    "category": "Jama",
+    "price": 4100,
+    "image": " /image/Rectangle9344.png ",
+    "rating": 4.9
+  },
+  {
+    "id": 20,
+    "name": "Silver Bridal Classic Polo",
+    "category": "Shirt",
+    "price": 1800,
+    "image": "/image/images0.jpg",
+    "rating": 2.8
+  }
+
+]
